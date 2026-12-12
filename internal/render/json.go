@@ -5,7 +5,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/MrWaifu24/weix/internal/events"
+	"github.com/voidkit24/weix/internal/events"
 )
 
 // Technique is an ATT&CK technique reference in JSON output.

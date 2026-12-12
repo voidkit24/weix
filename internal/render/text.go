@@ -9,7 +9,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/MrWaifu24/weix/internal/events"
+	"github.com/voidkit24/weix/internal/events"
 )
 
 const (

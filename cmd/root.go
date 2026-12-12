@@ -11,8 +11,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/MrWaifu24/weix/internal/events"
-	"github.com/MrWaifu24/weix/internal/render"
+	"github.com/voidkit24/weix/internal/events"
+	"github.com/voidkit24/weix/internal/render"
 )
 
 type options struct {

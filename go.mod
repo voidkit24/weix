@@ -1,4 +1,4 @@
-module github.com/MrWaifu24/weix
+module github.com/voidkit24/weix
 
 go 1.23
 

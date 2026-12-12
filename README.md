@@ -1,6 +1,6 @@
 # weix: Windows Event ID Explainer
 
-[![CI](https://github.com/MrWaifu24/weix/actions/workflows/ci.yml/badge.svg)](https://github.com/MrWaifu24/weix/actions/workflows/ci.yml)
+[![CI](https://github.com/voidkit24/weix/actions/workflows/ci.yml/badge.svg)](https://github.com/voidkit24/weix/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/go-1.23%2B-00ADD8?logo=go)](go.mod)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 <a href="https://www.namtao.com/0rwx/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/ai-w-dark.svg"><img src=".github/ai-w-light.svg" alt="AI use: Level W (Write), with help from an AI co-writer" height="20"></picture></a>
@@ -98,15 +98,15 @@ RELATED
 With Go 1.23+:
 
 ```sh
-go install github.com/MrWaifu24/weix@latest
+go install github.com/voidkit24/weix@latest
 ```
 
-Or download a prebuilt binary for Linux, macOS or Windows (amd64/arm64) from the [Releases](https://github.com/MrWaifu24/weix/releases) page.
+Or download a prebuilt binary for Linux, macOS or Windows (amd64/arm64) from the [Releases](https://github.com/voidkit24/weix/releases) page.
 
 Or build from source:
 
 ```sh
-git clone https://github.com/MrWaifu24/weix && cd weix
+git clone https://github.com/voidkit24/weix && cd weix
 go build -o weix .
 ```
 

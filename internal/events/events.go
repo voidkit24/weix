@@ -11,7 +11,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/MrWaifu24/weix/data"
+	"github.com/voidkit24/weix/data"
 )
 
 // Field describes an event field worth inspecting during triage.

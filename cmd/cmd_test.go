@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/MrWaifu24/weix/internal/events"
+	"github.com/voidkit24/weix/internal/events"
 )
 
 func run(t *testing.T, args ...string) (stdout, stderr string, err error) {
