@@ -4,7 +4,7 @@ package main
 import (
 	"os"
 
-	"github.com/MrWaifu24/weix/cmd"
+	"github.com/voidkit24/weix/cmd"
 )
 
 // version is overridden at build time via -ldflags "-X main.version=...".
